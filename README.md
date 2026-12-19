@@ -1,4 +1,4 @@
-# Lightworks user Fx library, September 27, 2026.
+# Lightworks user Fx library, December 19, 2026.
 
 The effects in this ZIP file were created by Lightworks users - thank you to all who have contributed, especially khaver, who started things off.  They will run on versions of Lightworks from 2023.1 upwards.  In the versions that support it you can directly browse and load these effects from within the Lightworks effects engine.
 
@@ -419,6 +419,7 @@ If you need to use two effects that have the same name, simply open one of them 
 |Barn door squeeze transition |Yes      |Yes      |BarndoorSqueezeTrans.fx |A barn door squeeze to/from the edge of frame          |
 |Bounce transition            |Yes      |Yes      |BounceTrans.fx          |Bounces the foreground up then falls back              |
 |Corner squeeze transition    |Yes      |Yes      |CornerSqueezeTrans.fx   |Corner wipe effect that squeezes or expands images     |
+|InAnimate V5                 |No       |Yes      |InAnimate-V5.fx         |A procedural entry and exit animation engine for LW    |
 |Indiarubber transition       |Yes      |Yes      |IndiarubberTrans.fx     |Stretches the image horizontally through dissolve      |
 |Pinch transitions            |Yes      |Yes      |PinchTrans.fx           |Pinches the outgoing video to a user-defined point     |
 |Split and zoom transition    |Yes      |No       |SplitAndZoomTrans.fx    |Splits outgoing video to reveal incoming zoom shot     |
